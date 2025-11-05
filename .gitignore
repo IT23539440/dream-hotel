@@ -1,0 +1,1 @@
+-e "node_modules\n.env\n/dist\n/build\n.DS_Store" 
